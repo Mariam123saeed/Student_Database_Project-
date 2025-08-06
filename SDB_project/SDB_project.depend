@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1723162692 source:d:\amit_project\sdb_project\main.c
+	<stdio.h>
+	<stdlib.h>
+	"STD.h"
+	"SDB.h"
+
+1723145466 d:\amit_project\sdb_project\std.h
+
+1723162456 d:\amit_project\sdb_project\sdb.h
+	"STD.h"
+
